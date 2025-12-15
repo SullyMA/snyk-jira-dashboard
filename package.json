@@ -9,7 +9,7 @@
     "eslint-plugin-react-hooks": "^4.6.0"
   },
   "dependencies": {
-    "@forge/api": "6.2.0",
+    "@forge/api": "6.3.0",
     "@forge/resolver": "1.7.1",
     "node-fetch": "^3.3.2"
   }
